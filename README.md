@@ -63,7 +63,7 @@ We address the "Silent Killers" of the Influence economy:
 ### 2. Installation
 ```powershell
 # Clone & Setup
-git clone https://github.com/YourRepo/stark_PyRust_Chain.git
+git clone https://github.com/rfd62794/stark_PyRust_Chain.git
 cd stark_PyRust_Chain
 
 # Build the Rust Extension
